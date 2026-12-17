@@ -2,7 +2,11 @@
 
 ## Supported versions
 
-Verdict is pre-alpha. No version is supported yet.
+| Version | Supported |
+|---------|-----------|
+| 1.1.0   | Yes       |
+
+Older versions are not supported.
 
 ## Report a vulnerability
 
